@@ -24,29 +24,29 @@
             <div class="headers bottom-row">Horas Jogadas</div>
             <div class="images full-row"><img src="assets/icons/Map.svg" alt=""></div>
             <div class="genres full-row">Aventura</div>
-            <div class="hours full-row">0</div>
+            <div class="hours full-row" id="adventure-hour">0</div>
             <div class="images full-row"><img src="assets/icons/Bow.svg" alt=""></div>
             <div class="genres full-row">Combate</div>
-            <div class="hours full-row">0</div>
+            <div class="hours full-row" id="combat-hour">0</div>
             <div class="images top-row"><img src="assets/icons/Pawn.svg" alt=""></div>
             <div class="genres top-row">Estratégia</div>
-            <div class="hours top-row">0</div>
+            <div class="hours top-row" id="strategy-hour">0</div>
         </div>
         <div id="horas-jogadas">
             <h2>Registre um Jogo</h2>
             <form action="">
                 <label for="game">Nome do Jogo:</label>
-                <input type="text" name="game" id="game">
+                <input type="text" name="game" id="game" required>
 
                 <label for="genre">Gênero:</label>
-                <select name="genre" id="genre">
+                <select name="genre" id="genre" required>
                     <option value="Aventura">Aventura</option>
                     <option value="Combate">Combate</option>
                     <option value="Estratégia">Estratégia</option>
                 </select>
 
                 <label for="hours">Horas Jogadas:</label>
-                <input type="number" name="hours" id="hours">
+                <input type="number" name="hours" id="hours" required>
 
                 <button type="submit">Enviar</button>
             </form>
@@ -63,17 +63,18 @@
                     </tr>
                 </thead>
                 <tbody>
+                    <!-- Exemplo de
                     <tr>
-                        <!-- Exemplo de
                         <td>The Witcher 3</td>
                         <td>Aventura</td>
                         <td>120</td>
-                        -->
                     </tr>
+                    -->
                 </tbody>
             </table>
         </div>
     </section>
     
+    <script src="script.js"></script>
 </body>
 </html>
