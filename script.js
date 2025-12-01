@@ -14,9 +14,9 @@ form.addEventListener("submit", (event) => {
     const hours = Number(hoursForm.value)
 
     if(!name || !hours || !genre){
-        window.alert("Preencha todos os elementos")
+        window.alert("Preencha todos os campos")
     } else if(isNaN(hours) || hours <= 0){
-        window.alert("Horas em números positivos")
+        window.alert("Horas devem ser números positivos")
     } else{
         generateRow(name, genre, hours)
         clearForm()

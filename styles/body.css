@@ -104,6 +104,7 @@
             border: 1px solid #ddd;
             padding: 8px;
             text-align: left;
+            width: calc(100%/3);
         }
         & th {
             background-color: #f2f2f2;
