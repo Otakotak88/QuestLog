@@ -18,27 +18,64 @@
         </nav>
     </header>
     <section class="container">
+        <!-- Eu tentei fazer uma tabela à mão e não ficou muito bom...-->
         <div id="tabela-generos">
-            <div></div>
-            <div class="headers">Gênero de Jogos</div>
-            <div class="headers">Horas Jogadas</div>
-            <div class="images"><img src="assets/icons/Map.svg" alt=""></div>
-            <div class="genres">Aventura</div>
-            <div class="hours">0</div>
-            <div class="images"><img src="assets/icons/Bow.svg" alt=""></div>
-            <div class="genres">Combate</div>
-            <div class="hours">0</div>
-            <div class="images"><img src="assets/icons/Pawn.svg" alt=""></div>
-            <div class="genres">Estratégia</div>
-            <div class="hours">0</div>
+            <div class="empty bottom-row"></div>
+            <div class="headers bottom-row">Gênero de Jogos</div>
+            <div class="headers bottom-row">Horas Jogadas</div>
+            <div class="images full-row"><img src="assets/icons/Map.svg" alt=""></div>
+            <div class="genres full-row">Aventura</div>
+            <div class="hours full-row" id="adventure-hour">0</div>
+            <div class="images full-row"><img src="assets/icons/Bow.svg" alt=""></div>
+            <div class="genres full-row">Combate</div>
+            <div class="hours full-row" id="combat-hour">0</div>
+            <div class="images top-row"><img src="assets/icons/Pawn.svg" alt=""></div>
+            <div class="genres top-row">Estratégia</div>
+            <div class="hours top-row" id="strategy-hour">0</div>
         </div>
         <div id="horas-jogadas">
-            horas
+            <h2>Registre um Jogo</h2>
+            <form action="">
+                <label for="game">Nome do Jogo:</label>
+                <input type="text" name="game" id="game" required>
+
+                <label for="genre">Gênero:</label>
+                <select name="genre" id="genre" required>
+                    <option value="Aventura">Aventura</option>
+                    <option value="Combate">Combate</option>
+                    <option value="Estratégia">Estratégia</option>
+                </select>
+
+                <label for="hours">Horas Jogadas:</label>
+                <input type="number" name="hours" id="hours" required>
+
+                <button type="submit">Enviar</button>
+            </form>
         </div>
         <div id="tabela-de-jogos">
-            jogos
+            <h2>Jogos Registrados</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Jogo</th>
+                        <th>Gênero</th>
+                        <th>Horas de Jogo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Exemplo de registro
+                    <tr>
+                        <td>The Witcher 3</td>
+                        <td>Aventura</td>
+                        <td>120</td>
+                    </tr>
+                -->
+                </tbody>
+            </table>
+        <!-- Realmente valeu a pena aprender a usar essas tags -->
         </div>
     </section>
     
+    <script src="script.js"></script>
 </body>
 </html>
